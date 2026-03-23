@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AU Campus Crime Map</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Georgia', serif; background: #f5f0eb; }
+  #header { background: #1a1a2e; color: white; padding: 16px 24px; }
+  #header h1 { font-size: 1.2rem; font-weight: normal; letter-spacing: 1px; }
+  #header p { font-size: 0.75rem; color: #aaa; margin-top: 3px; }
+  #controls { background: white; padding: 10px 20px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid #ddd; }
+  #year-controls { background: #f8f8f8; padding: 8px 20px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid #eee; }
+  .label { font-size: 0.82rem; color: #555; }
+  .filter-btn { padding: 4px 11px; border-radius: 20px; border: 1.5px solid #ccc; background: white; font-size: 0.76rem; cursor: pointer; transition: all 0.2s; }
+  .filter-btn:hover { border-color: #e74c3c; color: #e74c3c; }
+  .filter-btn.active { background: #1a1a2e; color: white; border-color: #1a1a2e; }
+  .year-btn { padding: 3px 10px; border-radius: 4px; border: 1.5px solid #ddd; background: white; font-size: 0.76rem; cursor: pointer; transition: all 0.2s; }
+  .year-btn:hover { border-color: #3498db; color: #3498db; }
+  .year-btn.active { background: #3498db; color: white; border-color: #3498db; }
+  #map { height: calc(100vh - 148px); }
+  .info-panel { background: white; border-radius: 8px; padding: 14px 16px; min-width: 210px; max-width: 240px; box-shadow: 0 2px 10px rgba(0,0,0,0.15); font-size: 0.8rem; }
+  .info-panel h3 { font-size: 0.92rem; color: #1a1a2e; margin-bottom: 8px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+  .info-panel .total { font-size: 1.8rem; font-weight: bold; color: #e74c3c; line-height: 1; }
+  .info-panel .total-label { font-size: 0.72rem; color: #888; margin-bottom: 10px; }
+  .cat-row { display: flex; justify-content: space-between; padding: 3px 0; border-bottom: 1px solid #f5f5f5; }
+  .cat-row:last-child { border-bottom: none; }
+  .cat-name { color: #555; }
+  .cat-count { font-weight: bold; color: #333; }
+  .legend { background: white; padding: 10px 14px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); font-size: 0.76rem; color: #555; }
+  .legend h4 { margin-bottom: 6px; color: #1a1a2e; font-size: 0.8rem; }
+  .legend-item { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+  .legend-circle { border-radius: 50%; background: rgba(231,76,60,0.5); border: 2px solid #e74c3c; flex-shrink: 0; }
+  .divider { width: 1px; height: 20px; background: #ddd; margin: 0 4px; }
+</style>
+</head>
+<body>
+<div id="header">
+  <h1>AU Campus Crime Map 2017-2026</h1>
+  <p>American University - Crime Log Data - Clery Act</p>
+</div>
+<div id="controls">
+  <span class="label">Category:</span>
+  <button class="filter-btn active" data-cat="All">All</button>
+  <div class="divider"></div>
+</div>
+<div id="year-controls">
+  <span class="label">Year:</span>
+  <button class="year-btn active" data-year="All">All Years</button>
+</div>
+<div id="map"></div>
+
+<script>
+const CATEGORY_COLORS = {
+  'Alcohol':'#e67e22','Theft':'#3498db','Property Crime':'#9b59b6',
+  'Drug':'#27ae60','Sexual Offense':'#e74c3c','Threats/Harassment':'#f39c12',
+  'Assault':'#c0392b','Fraud/Financial':'#1abc9c','Disorderly Conduct':'#95a5a6',
+  'Traffic':'#7f8c8d','Robbery':'#8e44ad','Domestic Violence':'#d35400',
+  'Other':'#bdc3c7','Noise/Disturbance':'#16a085','Public Safety':'#2980b9',
+  'Weapons':'#2c3e50','Alcohol/DUI':'#e74c3c','Hate Crime':'#1a1a2e',
+};
+
+const map = L.map('map').setView([38.9380, -77.0875], 16);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+  attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 19
+}).addTo(map);
+
+const info = L.control({ position: 'topright' });
+info.onAdd = function() {
+  this._div = L.DomUtil.create('div', 'info-panel');
+  this._div.innerHTML = '<h3>Hover over a building</h3><p style="color:#aaa;font-size:0.76rem;">Circle size = number of cases</p>';
+  return this._div;
+};
+info.addTo(map);
+
+const legend = L.control({ position: 'bottomright' });
+legend.onAdd = function() {
+  const div = L.DomUtil.create('div', 'legend');
+  div.innerHTML = '<h4>Cases</h4>' +
+    '<div class="legend-item"><div class="legend-circle" style="width:8px;height:8px;"></div> &lt; 20</div>' +
+    '<div class="legend-item"><div class="legend-circle" style="width:14px;height:14px;"></div> 20-80</div>' +
+    '<div class="legend-item"><div class="legend-circle" style="width:20px;height:20px;"></div> 80-200</div>' +
+    '<div class="legend-item"><div class="legend-circle" style="width:28px;height:28px;"></div> 200+</div>';
+  return div;
+};
+legend.addTo(map);
+
+let allData = [], markers = [], currentCat = 'All', currentYear = 'All';
+
+function getRadius(n) {
+  if (n === 0) return 4; if (n < 20) return 8;
+  if (n < 80) return 14; if (n < 200) return 20; return 28;
+}
+
+function getCount(d, cat, year) {
+  const src = year === 'All' ? { total: d.total, categories: d.categories }
+                             : (d.by_year[year] || { total: 0, categories: {} });
+  return cat === 'All' ? src.total : (src.categories[cat] || 0);
+}
+
+function getCats(d, year) {
+  return year === 'All' ? d.categories : ((d.by_year[year] || {}).categories || {});
+}
+
+function renderMarkers() {
+  markers.forEach(m => map.removeLayer(m));
+  markers = [];
+  allData.forEach(d => {
+    const count = getCount(d, currentCat, currentYear);
+    if (count === 0) return;
+    const color = currentCat === 'All' ? '#e74c3c' : (CATEGORY_COLORS[currentCat] || '#e74c3c');
+    const circle = L.circleMarker([d.lat, d.lon], {
+      radius: getRadius(count), fillColor: color, color: color,
+      weight: 2, opacity: 0.9, fillOpacity: 0.5
+    }).addTo(map);
+
+    circle.on('mouseover', function() {
+      this.setStyle({ fillOpacity: 0.8, weight: 3 });
+      const cats = Object.entries(getCats(d, currentYear)).sort((a,b) => b[1]-a[1]).slice(0, 8);
+      const yearLabel = currentYear === 'All' ? 'all years' : currentYear;
+      const catLabel = currentCat === 'All' ? 'total cases' : currentCat;
+      const catsHtml = currentCat === 'All' ? cats.map(([c,n]) =>
+        `<div class="cat-row"><span class="cat-name" style="color:${CATEGORY_COLORS[c]||'#555'}">${c}</span><span class="cat-count">${n}</span></div>`
+      ).join('') : '';
+      info._div.innerHTML = `<h3>${d.name}</h3><div class="total">${count}</div><div class="total-label">${catLabel} - ${yearLabel}</div>${catsHtml}`;
+    });
+    circle.on('mouseout', function() {
+      this.setStyle({ fillOpacity: 0.5, weight: 2 });
+      info._div.innerHTML = '<h3>Hover over a building</h3><p style="color:#aaa;font-size:0.76rem;">Circle size = number of cases</p>';
+    });
+    markers.push(circle);
+  });
+}
+
+function buildButtons(data) {
+  const cats = new Set();
+  data.forEach(d => Object.keys(d.categories).forEach(c => cats.add(c)));
+  const controls = document.getElementById('controls');
+  [...cats].sort().forEach(cat => {
+    const btn = document.createElement('button');
+    btn.className = 'filter-btn';
+    btn.dataset.cat = cat;
+    btn.textContent = cat;
+    btn.style.borderColor = CATEGORY_COLORS[cat] || '#ccc';
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentCat = cat; renderMarkers();
+    });
+    controls.appendChild(btn);
+  });
+  document.querySelector('.filter-btn[data-cat="All"]').addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    document.querySelector('.filter-btn[data-cat="All"]').classList.add('active');
+    currentCat = 'All'; renderMarkers();
+  });
+
+  const years = new Set();
+  data.forEach(d => Object.keys(d.by_year).forEach(y => years.add(y)));
+  const yearControls = document.getElementById('year-controls');
+  [...years].sort().forEach(year => {
+    const btn = document.createElement('button');
+    btn.className = 'year-btn';
+    btn.dataset.year = year;
+    btn.textContent = year;
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.year-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentYear = year; renderMarkers();
+    });
+    yearControls.appendChild(btn);
+  });
+  document.querySelector('.year-btn[data-year="All"]').addEventListener('click', () => {
+    document.querySelectorAll('.year-btn').forEach(b => b.classList.remove('active'));
+    document.querySelector('.year-btn[data-year="All"]').classList.add('active');
+    currentYear = 'All'; renderMarkers();
+  });
+}
+
+fetch('au_campus_map.json')
+  .then(r => r.json())
+  .then(data => { allData = data; buildButtons(data); renderMarkers(); })
+  .catch(() => {
+    document.getElementById('map').innerHTML =
+      '<p style="padding:20px;color:red;">Cannot load au_campus_map.json. Make sure it is in the same folder as this HTML file.</p>';
+  });
+</script>
+</body>
+</html>

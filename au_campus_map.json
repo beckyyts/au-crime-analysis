@@ -1,0 +1,2896 @@
+[
+  {
+    "name": "Anderson Hall",
+    "lat": 38.9368,
+    "lon": -77.0882,
+    "total": 405,
+    "categories": {
+      "Alcohol": 197,
+      "Assault": 8,
+      "Disorderly Conduct": 4,
+      "Domestic Violence": 4,
+      "Drug": 60,
+      "Fraud/Financial": 9,
+      "Other": 1,
+      "Property Crime": 62,
+      "Public Safety": 4,
+      "Sexual Offense": 19,
+      "Theft": 29,
+      "Threats/Harassment": 8
+    },
+    "by_year": {
+      "2017": {
+        "total": 118,
+        "categories": {
+          "Alcohol": 57,
+          "Assault": 3,
+          "Domestic Violence": 2,
+          "Drug": 16,
+          "Fraud/Financial": 3,
+          "Other": 1,
+          "Property Crime": 18,
+          "Sexual Offense": 3,
+          "Theft": 11,
+          "Threats/Harassment": 4
+        }
+      },
+      "2018": {
+        "total": 82,
+        "categories": {
+          "Alcohol": 46,
+          "Assault": 1,
+          "Disorderly Conduct": 1,
+          "Drug": 15,
+          "Fraud/Financial": 2,
+          "Property Crime": 6,
+          "Sexual Offense": 1,
+          "Theft": 8,
+          "Threats/Harassment": 2
+        }
+      },
+      "2019": {
+        "total": 67,
+        "categories": {
+          "Alcohol": 38,
+          "Assault": 2,
+          "Drug": 10,
+          "Fraud/Financial": 1,
+          "Property Crime": 7,
+          "Public Safety": 2,
+          "Sexual Offense": 5,
+          "Theft": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2020": {
+        "total": 50,
+        "categories": {
+          "Alcohol": 24,
+          "Assault": 2,
+          "Disorderly Conduct": 2,
+          "Domestic Violence": 2,
+          "Drug": 4,
+          "Property Crime": 10,
+          "Sexual Offense": 6
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 38,
+        "categories": {
+          "Alcohol": 16,
+          "Disorderly Conduct": 1,
+          "Drug": 8,
+          "Fraud/Financial": 3,
+          "Property Crime": 7,
+          "Sexual Offense": 1,
+          "Theft": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2023": {
+        "total": 34,
+        "categories": {
+          "Alcohol": 14,
+          "Drug": 5,
+          "Property Crime": 7,
+          "Public Safety": 1,
+          "Theft": 7
+        }
+      },
+      "2025": {
+        "total": 8,
+        "categories": {
+          "Drug": 1,
+          "Property Crime": 4,
+          "Sexual Offense": 3
+        }
+      },
+      "2026": {
+        "total": 6,
+        "categories": {
+          "Alcohol": 1,
+          "Property Crime": 3,
+          "Public Safety": 1,
+          "Theft": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Letts Hall",
+    "lat": 38.9375,
+    "lon": -77.0897,
+    "total": 300,
+    "categories": {
+      "Alcohol": 151,
+      "Assault": 12,
+      "Disorderly Conduct": 4,
+      "Domestic Violence": 2,
+      "Drug": 43,
+      "Fraud/Financial": 5,
+      "Noise/Disturbance": 2,
+      "Other": 2,
+      "Property Crime": 35,
+      "Public Safety": 1,
+      "Sexual Offense": 12,
+      "Theft": 16,
+      "Threats/Harassment": 13,
+      "Weapons": 2
+    },
+    "by_year": {
+      "2017": {
+        "total": 59,
+        "categories": {
+          "Alcohol": 21,
+          "Assault": 2,
+          "Drug": 7,
+          "Fraud/Financial": 1,
+          "Noise/Disturbance": 1,
+          "Other": 1,
+          "Property Crime": 8,
+          "Sexual Offense": 4,
+          "Theft": 5,
+          "Threats/Harassment": 8,
+          "Weapons": 1
+        }
+      },
+      "2018": {
+        "total": 47,
+        "categories": {
+          "Alcohol": 28,
+          "Assault": 2,
+          "Disorderly Conduct": 1,
+          "Drug": 5,
+          "Fraud/Financial": 3,
+          "Noise/Disturbance": 1,
+          "Property Crime": 4,
+          "Sexual Offense": 1,
+          "Theft": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2019": {
+        "total": 93,
+        "categories": {
+          "Alcohol": 55,
+          "Assault": 4,
+          "Disorderly Conduct": 1,
+          "Domestic Violence": 1,
+          "Drug": 16,
+          "Property Crime": 8,
+          "Public Safety": 1,
+          "Sexual Offense": 4,
+          "Theft": 3
+        }
+      },
+      "2020": {
+        "total": 36,
+        "categories": {
+          "Alcohol": 16,
+          "Drug": 8,
+          "Property Crime": 8,
+          "Theft": 2,
+          "Threats/Harassment": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 27,
+        "categories": {
+          "Alcohol": 13,
+          "Assault": 1,
+          "Disorderly Conduct": 2,
+          "Domestic Violence": 1,
+          "Drug": 5,
+          "Fraud/Financial": 1,
+          "Sexual Offense": 2,
+          "Theft": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2023": {
+        "total": 23,
+        "categories": {
+          "Alcohol": 12,
+          "Assault": 1,
+          "Drug": 2,
+          "Other": 1,
+          "Property Crime": 5,
+          "Theft": 2
+        }
+      },
+      "2025": {
+        "total": 5,
+        "categories": {
+          "Alcohol": 2,
+          "Assault": 1,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2026": {
+        "total": 9,
+        "categories": {
+          "Alcohol": 3,
+          "Assault": 1,
+          "Property Crime": 1,
+          "Sexual Offense": 1,
+          "Theft": 1,
+          "Threats/Harassment": 1,
+          "Weapons": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Centennial Hall",
+    "lat": 38.9361,
+    "lon": -77.0889,
+    "total": 204,
+    "categories": {
+      "Alcohol": 82,
+      "Assault": 9,
+      "Disorderly Conduct": 1,
+      "Domestic Violence": 2,
+      "Drug": 56,
+      "Fraud/Financial": 5,
+      "Other": 4,
+      "Property Crime": 12,
+      "Public Safety": 2,
+      "Sexual Offense": 8,
+      "Theft": 16,
+      "Threats/Harassment": 5,
+      "Weapons": 2
+    },
+    "by_year": {
+      "2017": {
+        "total": 41,
+        "categories": {
+          "Alcohol": 19,
+          "Assault": 1,
+          "Disorderly Conduct": 1,
+          "Drug": 11,
+          "Fraud/Financial": 1,
+          "Property Crime": 2,
+          "Sexual Offense": 2,
+          "Theft": 2,
+          "Threats/Harassment": 2
+        }
+      },
+      "2018": {
+        "total": 39,
+        "categories": {
+          "Alcohol": 18,
+          "Assault": 2,
+          "Drug": 12,
+          "Fraud/Financial": 1,
+          "Property Crime": 2,
+          "Sexual Offense": 1,
+          "Theft": 2,
+          "Threats/Harassment": 1
+        }
+      },
+      "2019": {
+        "total": 58,
+        "categories": {
+          "Alcohol": 23,
+          "Assault": 1,
+          "Domestic Violence": 1,
+          "Drug": 12,
+          "Fraud/Financial": 2,
+          "Other": 2,
+          "Property Crime": 4,
+          "Sexual Offense": 5,
+          "Theft": 6,
+          "Threats/Harassment": 1,
+          "Weapons": 1
+        }
+      },
+      "2020": {
+        "total": 26,
+        "categories": {
+          "Alcohol": 8,
+          "Assault": 2,
+          "Drug": 12,
+          "Other": 2,
+          "Property Crime": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 19,
+        "categories": {
+          "Alcohol": 9,
+          "Assault": 1,
+          "Domestic Violence": 1,
+          "Drug": 4,
+          "Fraud/Financial": 1,
+          "Theft": 2,
+          "Threats/Harassment": 1
+        }
+      },
+      "2023": {
+        "total": 14,
+        "categories": {
+          "Alcohol": 4,
+          "Assault": 2,
+          "Drug": 2,
+          "Property Crime": 1,
+          "Public Safety": 2,
+          "Theft": 3
+        }
+      },
+      "2025": {
+        "total": 3,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 1,
+          "Weapons": 1
+        }
+      },
+      "2026": {
+        "total": 4,
+        "categories": {
+          "Drug": 2,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Leonard Hall",
+    "lat": 38.9372,
+    "lon": -77.0905,
+    "total": 159,
+    "categories": {
+      "Alcohol": 73,
+      "Assault": 6,
+      "Disorderly Conduct": 5,
+      "Drug": 24,
+      "Hate Crime": 1,
+      "Property Crime": 25,
+      "Sexual Offense": 7,
+      "Theft": 17,
+      "Weapons": 1
+    },
+    "by_year": {
+      "2017": {
+        "total": 35,
+        "categories": {
+          "Alcohol": 16,
+          "Assault": 1,
+          "Disorderly Conduct": 1,
+          "Drug": 7,
+          "Property Crime": 8,
+          "Sexual Offense": 1,
+          "Theft": 1
+        }
+      },
+      "2018": {
+        "total": 32,
+        "categories": {
+          "Alcohol": 16,
+          "Assault": 2,
+          "Drug": 2,
+          "Property Crime": 9,
+          "Theft": 3
+        }
+      },
+      "2019": {
+        "total": 41,
+        "categories": {
+          "Alcohol": 23,
+          "Disorderly Conduct": 1,
+          "Drug": 10,
+          "Property Crime": 2,
+          "Sexual Offense": 1,
+          "Theft": 4
+        }
+      },
+      "2020": {
+        "total": 22,
+        "categories": {
+          "Alcohol": 4,
+          "Assault": 2,
+          "Disorderly Conduct": 2,
+          "Drug": 4,
+          "Sexual Offense": 4,
+          "Theft": 6
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 15,
+        "categories": {
+          "Alcohol": 6,
+          "Assault": 1,
+          "Disorderly Conduct": 1,
+          "Hate Crime": 1,
+          "Property Crime": 2,
+          "Sexual Offense": 1,
+          "Theft": 2,
+          "Weapons": 1
+        }
+      },
+      "2023": {
+        "total": 10,
+        "categories": {
+          "Alcohol": 6,
+          "Drug": 1,
+          "Property Crime": 3
+        }
+      },
+      "2025": {
+        "total": 3,
+        "categories": {
+          "Alcohol": 1,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2026": {
+        "total": 1,
+        "categories": {
+          "Alcohol": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Cassell Hall",
+    "lat": 38.9394,
+    "lon": -77.089,
+    "total": 113,
+    "categories": {
+      "Alcohol": 56,
+      "Assault": 4,
+      "Drug": 28,
+      "Fraud/Financial": 1,
+      "Property Crime": 4,
+      "Sexual Offense": 3,
+      "Theft": 11,
+      "Threats/Harassment": 6
+    },
+    "by_year": {
+      "2017": {
+        "total": 13,
+        "categories": {
+          "Alcohol": 10,
+          "Drug": 1,
+          "Sexual Offense": 1,
+          "Theft": 1
+        }
+      },
+      "2018": {
+        "total": 25,
+        "categories": {
+          "Alcohol": 9,
+          "Assault": 1,
+          "Drug": 6,
+          "Property Crime": 1,
+          "Sexual Offense": 2,
+          "Theft": 3,
+          "Threats/Harassment": 3
+        }
+      },
+      "2019": {
+        "total": 27,
+        "categories": {
+          "Alcohol": 16,
+          "Drug": 7,
+          "Theft": 3,
+          "Threats/Harassment": 1
+        }
+      },
+      "2020": {
+        "total": 18,
+        "categories": {
+          "Alcohol": 12,
+          "Drug": 6
+        }
+      },
+      "2021": {
+        "total": 4,
+        "categories": {
+          "Alcohol": 2,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2022": {
+        "total": 5,
+        "categories": {
+          "Alcohol": 3,
+          "Assault": 1,
+          "Fraud/Financial": 1
+        }
+      },
+      "2023": {
+        "total": 14,
+        "categories": {
+          "Alcohol": 2,
+          "Assault": 2,
+          "Drug": 5,
+          "Property Crime": 1,
+          "Theft": 2,
+          "Threats/Harassment": 2
+        }
+      },
+      "2025": {
+        "total": 6,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 3,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "McDowell Hall",
+    "lat": 38.9387,
+    "lon": -77.0888,
+    "total": 113,
+    "categories": {
+      "Alcohol": 43,
+      "Assault": 6,
+      "Drug": 27,
+      "Fraud/Financial": 3,
+      "Property Crime": 20,
+      "Sexual Offense": 2,
+      "Theft": 6,
+      "Threats/Harassment": 6
+    },
+    "by_year": {
+      "2017": {
+        "total": 19,
+        "categories": {
+          "Alcohol": 9,
+          "Assault": 1,
+          "Drug": 6,
+          "Theft": 3
+        }
+      },
+      "2018": {
+        "total": 40,
+        "categories": {
+          "Alcohol": 15,
+          "Assault": 2,
+          "Drug": 10,
+          "Property Crime": 11,
+          "Sexual Offense": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2019": {
+        "total": 19,
+        "categories": {
+          "Alcohol": 9,
+          "Assault": 1,
+          "Drug": 5,
+          "Fraud/Financial": 1,
+          "Property Crime": 3
+        }
+      },
+      "2020": {
+        "total": 8,
+        "categories": {
+          "Drug": 2,
+          "Theft": 2,
+          "Threats/Harassment": 4
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 12,
+        "categories": {
+          "Alcohol": 4,
+          "Assault": 1,
+          "Drug": 3,
+          "Fraud/Financial": 1,
+          "Property Crime": 1,
+          "Sexual Offense": 1,
+          "Theft": 1
+        }
+      },
+      "2023": {
+        "total": 14,
+        "categories": {
+          "Alcohol": 6,
+          "Assault": 1,
+          "Drug": 1,
+          "Fraud/Financial": 1,
+          "Property Crime": 4,
+          "Threats/Harassment": 1
+        }
+      },
+      "2025": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Constitution Hall",
+    "lat": 38.938,
+    "lon": -77.0875,
+    "total": 75,
+    "categories": {
+      "Alcohol": 25,
+      "Assault": 2,
+      "Disorderly Conduct": 2,
+      "Drug": 13,
+      "Hate Crime": 1,
+      "Other": 2,
+      "Property Crime": 7,
+      "Sexual Offense": 2,
+      "Theft": 15,
+      "Threats/Harassment": 6
+    },
+    "by_year": {
+      "2017": {
+        "total": 8,
+        "categories": {
+          "Alcohol": 5,
+          "Disorderly Conduct": 1,
+          "Theft": 2
+        }
+      },
+      "2018": {
+        "total": 24,
+        "categories": {
+          "Alcohol": 9,
+          "Assault": 1,
+          "Drug": 6,
+          "Property Crime": 2,
+          "Theft": 6
+        }
+      },
+      "2019": {
+        "total": 13,
+        "categories": {
+          "Alcohol": 3,
+          "Disorderly Conduct": 1,
+          "Drug": 3,
+          "Property Crime": 1,
+          "Theft": 2,
+          "Threats/Harassment": 3
+        }
+      },
+      "2020": {
+        "total": 10,
+        "categories": {
+          "Alcohol": 2,
+          "Drug": 2,
+          "Other": 2,
+          "Sexual Offense": 2,
+          "Threats/Harassment": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 7,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 1,
+          "Property Crime": 2,
+          "Theft": 3
+        }
+      },
+      "2023": {
+        "total": 12,
+        "categories": {
+          "Alcohol": 5,
+          "Assault": 1,
+          "Drug": 1,
+          "Hate Crime": 1,
+          "Property Crime": 2,
+          "Theft": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 1,
+        "categories": {
+          "Theft": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Mary Graydon Center",
+    "lat": 38.9385,
+    "lon": -77.0862,
+    "total": 110,
+    "categories": {
+      "Alcohol": 2,
+      "Assault": 9,
+      "Disorderly Conduct": 4,
+      "Drug": 2,
+      "Fraud/Financial": 6,
+      "Property Crime": 33,
+      "Public Safety": 1,
+      "Sexual Offense": 6,
+      "Theft": 38,
+      "Threats/Harassment": 8,
+      "Traffic": 1
+    },
+    "by_year": {
+      "2017": {
+        "total": 30,
+        "categories": {
+          "Alcohol": 2,
+          "Assault": 2,
+          "Disorderly Conduct": 2,
+          "Drug": 2,
+          "Property Crime": 10,
+          "Public Safety": 1,
+          "Theft": 9,
+          "Threats/Harassment": 1,
+          "Traffic": 1
+        }
+      },
+      "2018": {
+        "total": 19,
+        "categories": {
+          "Assault": 3,
+          "Disorderly Conduct": 1,
+          "Property Crime": 4,
+          "Sexual Offense": 1,
+          "Theft": 9,
+          "Threats/Harassment": 1
+        }
+      },
+      "2019": {
+        "total": 28,
+        "categories": {
+          "Assault": 3,
+          "Disorderly Conduct": 1,
+          "Fraud/Financial": 5,
+          "Property Crime": 4,
+          "Sexual Offense": 1,
+          "Theft": 11,
+          "Threats/Harassment": 3
+        }
+      },
+      "2020": {
+        "total": 6,
+        "categories": {
+          "Property Crime": 4,
+          "Sexual Offense": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 10,
+        "categories": {
+          "Fraud/Financial": 1,
+          "Property Crime": 3,
+          "Sexual Offense": 2,
+          "Theft": 4
+        }
+      },
+      "2023": {
+        "total": 15,
+        "categories": {
+          "Assault": 1,
+          "Property Crime": 6,
+          "Theft": 5,
+          "Threats/Harassment": 3
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 2
+        }
+      }
+    }
+  },
+  {
+    "name": "Hughes Hall",
+    "lat": 38.9383,
+    "lon": -77.0885,
+    "total": 67,
+    "categories": {
+      "Alcohol": 28,
+      "Drug": 15,
+      "Property Crime": 10,
+      "Sexual Offense": 3,
+      "Theft": 6,
+      "Threats/Harassment": 5
+    },
+    "by_year": {
+      "2017": {
+        "total": 19,
+        "categories": {
+          "Alcohol": 10,
+          "Drug": 2,
+          "Property Crime": 4,
+          "Theft": 1,
+          "Threats/Harassment": 2
+        }
+      },
+      "2018": {
+        "total": 10,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 6,
+          "Property Crime": 2,
+          "Threats/Harassment": 1
+        }
+      },
+      "2019": {
+        "total": 14,
+        "categories": {
+          "Alcohol": 5,
+          "Drug": 2,
+          "Property Crime": 2,
+          "Sexual Offense": 1,
+          "Theft": 3,
+          "Threats/Harassment": 1
+        }
+      },
+      "2020": {
+        "total": 4,
+        "categories": {
+          "Alcohol": 2,
+          "Drug": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 8,
+        "categories": {
+          "Alcohol": 5,
+          "Drug": 2,
+          "Sexual Offense": 1
+        }
+      },
+      "2023": {
+        "total": 9,
+        "categories": {
+          "Alcohol": 4,
+          "Drug": 1,
+          "Property Crime": 2,
+          "Theft": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2025": {
+        "total": 2,
+        "categories": {
+          "Sexual Offense": 1,
+          "Theft": 1
+        }
+      },
+      "2026": {
+        "total": 1,
+        "categories": {
+          "Alcohol": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Nebraska Hall",
+    "lat": 38.9393,
+    "lon": -77.0855,
+    "total": 40,
+    "categories": {
+      "Alcohol": 9,
+      "Assault": 2,
+      "Drug": 11,
+      "Property Crime": 6,
+      "Sexual Offense": 1,
+      "Theft": 6,
+      "Threats/Harassment": 5
+    },
+    "by_year": {
+      "2017": {
+        "total": 12,
+        "categories": {
+          "Alcohol": 3,
+          "Drug": 1,
+          "Property Crime": 2,
+          "Theft": 3,
+          "Threats/Harassment": 3
+        }
+      },
+      "2018": {
+        "total": 9,
+        "categories": {
+          "Alcohol": 3,
+          "Assault": 1,
+          "Drug": 3,
+          "Theft": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2019": {
+        "total": 4,
+        "categories": {
+          "Drug": 2,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2020": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 7,
+        "categories": {
+          "Alcohol": 3,
+          "Drug": 2,
+          "Sexual Offense": 1,
+          "Theft": 1
+        }
+      },
+      "2023": {
+        "total": 6,
+        "categories": {
+          "Assault": 1,
+          "Drug": 3,
+          "Property Crime": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Roper Hall",
+    "lat": 38.9365,
+    "lon": -77.0878,
+    "total": 30,
+    "categories": {
+      "Alcohol": 10,
+      "Disorderly Conduct": 1,
+      "Domestic Violence": 1,
+      "Drug": 9,
+      "Property Crime": 2,
+      "Sexual Offense": 1,
+      "Theft": 4,
+      "Threats/Harassment": 2
+    },
+    "by_year": {
+      "2017": {
+        "total": 4,
+        "categories": {
+          "Alcohol": 4
+        }
+      },
+      "2018": {
+        "total": 10,
+        "categories": {
+          "Alcohol": 4,
+          "Drug": 5,
+          "Sexual Offense": 1
+        }
+      },
+      "2019": {
+        "total": 6,
+        "categories": {
+          "Alcohol": 1,
+          "Disorderly Conduct": 1,
+          "Drug": 2,
+          "Theft": 2
+        }
+      },
+      "2020": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 5,
+        "categories": {
+          "Alcohol": 1,
+          "Domestic Violence": 1,
+          "Drug": 1,
+          "Threats/Harassment": 2
+        }
+      },
+      "2023": {
+        "total": 3,
+        "categories": {
+          "Drug": 1,
+          "Theft": 2
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Kerwin Hall",
+    "lat": 38.939,
+    "lon": -77.0878,
+    "total": 25,
+    "categories": {
+      "Alcohol": 2,
+      "Disorderly Conduct": 2,
+      "Property Crime": 7,
+      "Theft": 10,
+      "Threats/Harassment": 4
+    },
+    "by_year": {
+      "2017": {
+        "total": 1,
+        "categories": {
+          "Threats/Harassment": 1
+        }
+      },
+      "2018": {
+        "total": 2,
+        "categories": {
+          "Theft": 2
+        }
+      },
+      "2019": {
+        "total": 7,
+        "categories": {
+          "Alcohol": 1,
+          "Disorderly Conduct": 2,
+          "Property Crime": 1,
+          "Theft": 2,
+          "Threats/Harassment": 1
+        }
+      },
+      "2020": {
+        "total": 2,
+        "categories": {
+          "Theft": 2
+        }
+      },
+      "2021": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      },
+      "2022": {
+        "total": 3,
+        "categories": {
+          "Theft": 3
+        }
+      },
+      "2023": {
+        "total": 6,
+        "categories": {
+          "Alcohol": 1,
+          "Property Crime": 3,
+          "Theft": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2025": {
+        "total": 3,
+        "categories": {
+          "Property Crime": 2,
+          "Threats/Harassment": 1
+        }
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Katzen Arts Center",
+    "lat": 38.9392,
+    "lon": -77.087,
+    "total": 63,
+    "categories": {
+      "Alcohol": 3,
+      "Drug": 5,
+      "Hate Crime": 1,
+      "Other": 1,
+      "Property Crime": 29,
+      "Public Safety": 1,
+      "Sexual Offense": 2,
+      "Theft": 21
+    },
+    "by_year": {
+      "2017": {
+        "total": 15,
+        "categories": {
+          "Drug": 3,
+          "Property Crime": 7,
+          "Sexual Offense": 1,
+          "Theft": 4
+        }
+      },
+      "2018": {
+        "total": 22,
+        "categories": {
+          "Drug": 2,
+          "Property Crime": 11,
+          "Sexual Offense": 1,
+          "Theft": 8
+        }
+      },
+      "2019": {
+        "total": 10,
+        "categories": {
+          "Alcohol": 1,
+          "Other": 1,
+          "Property Crime": 3,
+          "Theft": 5
+        }
+      },
+      "2020": {
+        "total": 8,
+        "categories": {
+          "Alcohol": 2,
+          "Property Crime": 4,
+          "Theft": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 3,
+        "categories": {
+          "Property Crime": 1,
+          "Public Safety": 1,
+          "Theft": 1
+        }
+      },
+      "2023": {
+        "total": 5,
+        "categories": {
+          "Hate Crime": 1,
+          "Property Crime": 3,
+          "Theft": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Bender Library",
+    "lat": 38.9383,
+    "lon": -77.0871,
+    "total": 56,
+    "categories": {
+      "Disorderly Conduct": 1,
+      "Drug": 1,
+      "Fraud/Financial": 2,
+      "Hate Crime": 1,
+      "Other": 2,
+      "Property Crime": 18,
+      "Sexual Offense": 4,
+      "Theft": 24,
+      "Threats/Harassment": 2,
+      "Traffic": 1
+    },
+    "by_year": {
+      "2017": {
+        "total": 15,
+        "categories": {
+          "Property Crime": 8,
+          "Theft": 6,
+          "Threats/Harassment": 1
+        }
+      },
+      "2018": {
+        "total": 8,
+        "categories": {
+          "Fraud/Financial": 1,
+          "Property Crime": 3,
+          "Theft": 4
+        }
+      },
+      "2019": {
+        "total": 12,
+        "categories": {
+          "Other": 1,
+          "Property Crime": 1,
+          "Sexual Offense": 1,
+          "Theft": 8,
+          "Traffic": 1
+        }
+      },
+      "2020": {
+        "total": 6,
+        "categories": {
+          "Property Crime": 2,
+          "Sexual Offense": 2,
+          "Theft": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 6,
+        "categories": {
+          "Drug": 1,
+          "Fraud/Financial": 1,
+          "Other": 1,
+          "Property Crime": 1,
+          "Theft": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2023": {
+        "total": 7,
+        "categories": {
+          "Disorderly Conduct": 1,
+          "Hate Crime": 1,
+          "Property Crime": 3,
+          "Theft": 2
+        }
+      },
+      "2025": {
+        "total": 2,
+        "categories": {
+          "Sexual Offense": 1,
+          "Theft": 1
+        }
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Sports Center",
+    "lat": 38.9356,
+    "lon": -77.0867,
+    "total": 66,
+    "categories": {
+      "Alcohol": 1,
+      "Assault": 2,
+      "Disorderly Conduct": 1,
+      "Drug": 2,
+      "Fraud/Financial": 3,
+      "Other": 1,
+      "Property Crime": 20,
+      "Sexual Offense": 1,
+      "Theft": 26,
+      "Traffic": 9
+    },
+    "by_year": {
+      "2017": {
+        "total": 13,
+        "categories": {
+          "Drug": 1,
+          "Property Crime": 5,
+          "Sexual Offense": 1,
+          "Theft": 5,
+          "Traffic": 1
+        }
+      },
+      "2018": {
+        "total": 22,
+        "categories": {
+          "Alcohol": 1,
+          "Assault": 1,
+          "Fraud/Financial": 3,
+          "Other": 1,
+          "Property Crime": 3,
+          "Theft": 10,
+          "Traffic": 3
+        }
+      },
+      "2019": {
+        "total": 7,
+        "categories": {
+          "Theft": 4,
+          "Traffic": 3
+        }
+      },
+      "2020": {
+        "total": 8,
+        "categories": {
+          "Property Crime": 6,
+          "Theft": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 6,
+        "categories": {
+          "Drug": 1,
+          "Property Crime": 1,
+          "Theft": 3,
+          "Traffic": 1
+        }
+      },
+      "2023": {
+        "total": 8,
+        "categories": {
+          "Disorderly Conduct": 1,
+          "Property Crime": 4,
+          "Theft": 2,
+          "Traffic": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 2,
+        "categories": {
+          "Assault": 1,
+          "Property Crime": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Federal Hall",
+    "lat": 38.9378,
+    "lon": -77.0868,
+    "total": 34,
+    "categories": {
+      "Alcohol": 14,
+      "Assault": 1,
+      "Drug": 8,
+      "Property Crime": 3,
+      "Sexual Offense": 2,
+      "Theft": 5,
+      "Threats/Harassment": 1
+    },
+    "by_year": {
+      "2017": {
+        "total": 7,
+        "categories": {
+          "Alcohol": 3,
+          "Drug": 2,
+          "Theft": 2
+        }
+      },
+      "2018": {
+        "total": 6,
+        "categories": {
+          "Alcohol": 3,
+          "Drug": 1,
+          "Sexual Offense": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2019": {
+        "total": 9,
+        "categories": {
+          "Alcohol": 4,
+          "Assault": 1,
+          "Drug": 2,
+          "Property Crime": 1,
+          "Sexual Offense": 1
+        }
+      },
+      "2020": {
+        "total": 4,
+        "categories": {
+          "Alcohol": 2,
+          "Theft": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 3,
+        "categories": {
+          "Alcohol": 2,
+          "Drug": 1
+        }
+      },
+      "2023": {
+        "total": 3,
+        "categories": {
+          "Drug": 1,
+          "Property Crime": 2
+        }
+      },
+      "2025": {
+        "total": 1,
+        "categories": {
+          "Drug": 1
+        }
+      },
+      "2026": {
+        "total": 1,
+        "categories": {
+          "Theft": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Hurst Hall",
+    "lat": 38.9377,
+    "lon": -77.088,
+    "total": 9,
+    "categories": {
+      "Assault": 2,
+      "Property Crime": 3,
+      "Theft": 2,
+      "Threats/Harassment": 2
+    },
+    "by_year": {
+      "2017": {
+        "total": 1,
+        "categories": {
+          "Theft": 1
+        }
+      },
+      "2018": {
+        "total": 4,
+        "categories": {
+          "Assault": 1,
+          "Property Crime": 1,
+          "Threats/Harassment": 2
+        }
+      },
+      "2019": {
+        "total": 1,
+        "categories": {
+          "Assault": 1
+        }
+      },
+      "2020": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 1,
+        "categories": {
+          "Theft": 1
+        }
+      },
+      "2023": {
+        "total": 0,
+        "categories": {}
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Don Myers Building",
+    "lat": 38.9398,
+    "lon": -77.0862,
+    "total": 33,
+    "categories": {
+      "Domestic Violence": 1,
+      "Drug": 2,
+      "Fraud/Financial": 5,
+      "Other": 1,
+      "Property Crime": 8,
+      "Sexual Offense": 1,
+      "Theft": 5,
+      "Threats/Harassment": 10
+    },
+    "by_year": {
+      "2017": {
+        "total": 10,
+        "categories": {
+          "Domestic Violence": 1,
+          "Fraud/Financial": 2,
+          "Property Crime": 2,
+          "Sexual Offense": 1,
+          "Threats/Harassment": 4
+        }
+      },
+      "2018": {
+        "total": 5,
+        "categories": {
+          "Property Crime": 2,
+          "Threats/Harassment": 3
+        }
+      },
+      "2019": {
+        "total": 6,
+        "categories": {
+          "Fraud/Financial": 1,
+          "Other": 1,
+          "Theft": 2,
+          "Threats/Harassment": 2
+        }
+      },
+      "2020": {
+        "total": 4,
+        "categories": {
+          "Drug": 2,
+          "Property Crime": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 3,
+        "categories": {
+          "Theft": 2,
+          "Threats/Harassment": 1
+        }
+      },
+      "2023": {
+        "total": 4,
+        "categories": {
+          "Fraud/Financial": 2,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "SIS Building",
+    "lat": 38.937,
+    "lon": -77.0858,
+    "total": 31,
+    "categories": {
+      "Alcohol": 2,
+      "Alcohol/DUI": 2,
+      "Assault": 3,
+      "Drug": 2,
+      "Fraud/Financial": 1,
+      "Property Crime": 9,
+      "Theft": 11,
+      "Threats/Harassment": 1
+    },
+    "by_year": {
+      "2017": {
+        "total": 9,
+        "categories": {
+          "Alcohol": 1,
+          "Assault": 1,
+          "Property Crime": 3,
+          "Theft": 4
+        }
+      },
+      "2018": {
+        "total": 7,
+        "categories": {
+          "Alcohol": 1,
+          "Alcohol/DUI": 1,
+          "Property Crime": 1,
+          "Theft": 3,
+          "Threats/Harassment": 1
+        }
+      },
+      "2019": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2020": {
+        "total": 0,
+        "categories": {}
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 5,
+        "categories": {
+          "Drug": 1,
+          "Property Crime": 2,
+          "Theft": 2
+        }
+      },
+      "2023": {
+        "total": 6,
+        "categories": {
+          "Alcohol/DUI": 1,
+          "Drug": 1,
+          "Fraud/Financial": 1,
+          "Property Crime": 2,
+          "Theft": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 2,
+        "categories": {
+          "Assault": 2
+        }
+      }
+    }
+  },
+  {
+    "name": "McKinley Building",
+    "lat": 38.9395,
+    "lon": -77.0873,
+    "total": 14,
+    "categories": {
+      "Property Crime": 7,
+      "Theft": 7
+    },
+    "by_year": {
+      "2017": {
+        "total": 3,
+        "categories": {
+          "Property Crime": 1,
+          "Theft": 2
+        }
+      },
+      "2018": {
+        "total": 1,
+        "categories": {
+          "Theft": 1
+        }
+      },
+      "2019": {
+        "total": 5,
+        "categories": {
+          "Property Crime": 1,
+          "Theft": 4
+        }
+      },
+      "2020": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 0,
+        "categories": {}
+      },
+      "2023": {
+        "total": 3,
+        "categories": {
+          "Property Crime": 3
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Spring Valley Building",
+    "lat": 38.9355,
+    "lon": -77.0845,
+    "total": 35,
+    "categories": {
+      "Alcohol": 1,
+      "Assault": 3,
+      "Drug": 1,
+      "Fraud/Financial": 1,
+      "Other": 1,
+      "Property Crime": 15,
+      "Theft": 9,
+      "Threats/Harassment": 1,
+      "Traffic": 3
+    },
+    "by_year": {
+      "2017": {
+        "total": 6,
+        "categories": {
+          "Property Crime": 4,
+          "Traffic": 2
+        }
+      },
+      "2018": {
+        "total": 11,
+        "categories": {
+          "Alcohol": 1,
+          "Assault": 1,
+          "Drug": 1,
+          "Property Crime": 3,
+          "Theft": 3,
+          "Threats/Harassment": 1,
+          "Traffic": 1
+        }
+      },
+      "2019": {
+        "total": 6,
+        "categories": {
+          "Property Crime": 3,
+          "Theft": 3
+        }
+      },
+      "2020": {
+        "total": 6,
+        "categories": {
+          "Assault": 2,
+          "Property Crime": 2,
+          "Theft": 2
+        }
+      },
+      "2021": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      },
+      "2022": {
+        "total": 3,
+        "categories": {
+          "Fraud/Financial": 1,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2023": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 1,
+        "categories": {
+          "Other": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Butler Pavilion",
+    "lat": 38.9362,
+    "lon": -77.086,
+    "total": 18,
+    "categories": {
+      "Assault": 2,
+      "Drug": 2,
+      "Fraud/Financial": 1,
+      "Property Crime": 5,
+      "Theft": 8
+    },
+    "by_year": {
+      "2017": {
+        "total": 4,
+        "categories": {
+          "Drug": 1,
+          "Property Crime": 2,
+          "Theft": 1
+        }
+      },
+      "2018": {
+        "total": 2,
+        "categories": {
+          "Theft": 2
+        }
+      },
+      "2019": {
+        "total": 4,
+        "categories": {
+          "Fraud/Financial": 1,
+          "Property Crime": 1,
+          "Theft": 2
+        }
+      },
+      "2020": {
+        "total": 2,
+        "categories": {
+          "Theft": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2023": {
+        "total": 4,
+        "categories": {
+          "Assault": 2,
+          "Drug": 1,
+          "Property Crime": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Battelle Building",
+    "lat": 38.9375,
+    "lon": -77.0884,
+    "total": 7,
+    "categories": {
+      "Disorderly Conduct": 1,
+      "Property Crime": 3,
+      "Robbery": 1,
+      "Theft": 2
+    },
+    "by_year": {
+      "2017": {
+        "total": 1,
+        "categories": {
+          "Disorderly Conduct": 1
+        }
+      },
+      "2018": {
+        "total": 1,
+        "categories": {
+          "Robbery": 1
+        }
+      },
+      "2019": {
+        "total": 1,
+        "categories": {
+          "Theft": 1
+        }
+      },
+      "2020": {
+        "total": 0,
+        "categories": {}
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2023": {
+        "total": 0,
+        "categories": {}
+      },
+      "2025": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      },
+      "2026": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Kogod School of Business",
+    "lat": 38.938,
+    "lon": -77.0879,
+    "total": 16,
+    "categories": {
+      "Alcohol": 1,
+      "Assault": 1,
+      "Disorderly Conduct": 3,
+      "Drug": 2,
+      "Fraud/Financial": 3,
+      "Property Crime": 3,
+      "Theft": 3
+    },
+    "by_year": {
+      "2017": {
+        "total": 7,
+        "categories": {
+          "Disorderly Conduct": 1,
+          "Drug": 1,
+          "Fraud/Financial": 1,
+          "Property Crime": 3,
+          "Theft": 1
+        }
+      },
+      "2018": {
+        "total": 1,
+        "categories": {
+          "Theft": 1
+        }
+      },
+      "2019": {
+        "total": 0,
+        "categories": {}
+      },
+      "2020": {
+        "total": 2,
+        "categories": {
+          "Disorderly Conduct": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 2,
+        "categories": {
+          "Fraud/Financial": 2
+        }
+      },
+      "2023": {
+        "total": 2,
+        "categories": {
+          "Assault": 1,
+          "Theft": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 2,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Kay Spiritual Center",
+    "lat": 38.938,
+    "lon": -77.0872,
+    "total": 10,
+    "categories": {
+      "Alcohol": 3,
+      "Property Crime": 4,
+      "Theft": 2,
+      "Threats/Harassment": 1
+    },
+    "by_year": {
+      "2017": {
+        "total": 1,
+        "categories": {
+          "Threats/Harassment": 1
+        }
+      },
+      "2018": {
+        "total": 1,
+        "categories": {
+          "Theft": 1
+        }
+      },
+      "2019": {
+        "total": 3,
+        "categories": {
+          "Property Crime": 2,
+          "Theft": 1
+        }
+      },
+      "2020": {
+        "total": 2,
+        "categories": {
+          "Alcohol": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 2,
+        "categories": {
+          "Alcohol": 1,
+          "Property Crime": 1
+        }
+      },
+      "2023": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Berkshire Apartments",
+    "lat": 38.9407,
+    "lon": -77.0889,
+    "total": 44,
+    "categories": {
+      "Alcohol": 8,
+      "Assault": 1,
+      "Drug": 4,
+      "Fraud/Financial": 1,
+      "Noise/Disturbance": 2,
+      "Property Crime": 4,
+      "Sexual Offense": 1,
+      "Theft": 19,
+      "Threats/Harassment": 4
+    },
+    "by_year": {
+      "2017": {
+        "total": 18,
+        "categories": {
+          "Assault": 1,
+          "Drug": 1,
+          "Fraud/Financial": 1,
+          "Property Crime": 3,
+          "Theft": 10,
+          "Threats/Harassment": 2
+        }
+      },
+      "2018": {
+        "total": 18,
+        "categories": {
+          "Alcohol": 5,
+          "Drug": 3,
+          "Noise/Disturbance": 1,
+          "Sexual Offense": 1,
+          "Theft": 7,
+          "Threats/Harassment": 1
+        }
+      },
+      "2019": {
+        "total": 4,
+        "categories": {
+          "Alcohol": 1,
+          "Noise/Disturbance": 1,
+          "Property Crime": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2020": {
+        "total": 4,
+        "categories": {
+          "Alcohol": 2,
+          "Theft": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 0,
+        "categories": {}
+      },
+      "2023": {
+        "total": 0,
+        "categories": {}
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "WCL Grounds",
+    "lat": 38.935,
+    "lon": -77.0848,
+    "total": 37,
+    "categories": {
+      "Alcohol": 2,
+      "Assault": 1,
+      "Disorderly Conduct": 1,
+      "Drug": 1,
+      "Fraud/Financial": 1,
+      "Other": 1,
+      "Property Crime": 10,
+      "Robbery": 1,
+      "Theft": 12,
+      "Threats/Harassment": 5,
+      "Traffic": 2
+    },
+    "by_year": {
+      "2017": {
+        "total": 3,
+        "categories": {
+          "Theft": 2,
+          "Traffic": 1
+        }
+      },
+      "2018": {
+        "total": 14,
+        "categories": {
+          "Assault": 1,
+          "Other": 1,
+          "Property Crime": 2,
+          "Theft": 7,
+          "Threats/Harassment": 2,
+          "Traffic": 1
+        }
+      },
+      "2019": {
+        "total": 3,
+        "categories": {
+          "Alcohol": 1,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2020": {
+        "total": 6,
+        "categories": {
+          "Property Crime": 4,
+          "Threats/Harassment": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 4,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 1,
+          "Property Crime": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2023": {
+        "total": 6,
+        "categories": {
+          "Disorderly Conduct": 1,
+          "Fraud/Financial": 1,
+          "Property Crime": 2,
+          "Robbery": 1,
+          "Theft": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 1,
+        "categories": {
+          "Theft": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "WCL Yuma Building",
+    "lat": 38.9348,
+    "lon": -77.0852,
+    "total": 32,
+    "categories": {
+      "Assault": 2,
+      "Disorderly Conduct": 1,
+      "Fraud/Financial": 2,
+      "Other": 1,
+      "Property Crime": 7,
+      "Public Safety": 1,
+      "Theft": 17,
+      "Threats/Harassment": 1
+    },
+    "by_year": {
+      "2017": {
+        "total": 9,
+        "categories": {
+          "Fraud/Financial": 1,
+          "Property Crime": 3,
+          "Theft": 5
+        }
+      },
+      "2018": {
+        "total": 6,
+        "categories": {
+          "Other": 1,
+          "Property Crime": 1,
+          "Public Safety": 1,
+          "Theft": 2,
+          "Threats/Harassment": 1
+        }
+      },
+      "2019": {
+        "total": 7,
+        "categories": {
+          "Assault": 1,
+          "Fraud/Financial": 1,
+          "Theft": 5
+        }
+      },
+      "2020": {
+        "total": 4,
+        "categories": {
+          "Property Crime": 2,
+          "Theft": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 2,
+        "categories": {
+          "Theft": 2
+        }
+      },
+      "2023": {
+        "total": 2,
+        "categories": {
+          "Disorderly Conduct": 1,
+          "Theft": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 2,
+        "categories": {
+          "Assault": 1,
+          "Property Crime": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "WCL Warren Building",
+    "lat": 38.9345,
+    "lon": -77.0855,
+    "total": 15,
+    "categories": {
+      "Fraud/Financial": 2,
+      "Property Crime": 2,
+      "Theft": 9,
+      "Threats/Harassment": 2
+    },
+    "by_year": {
+      "2017": {
+        "total": 2,
+        "categories": {
+          "Fraud/Financial": 1,
+          "Property Crime": 1
+        }
+      },
+      "2018": {
+        "total": 2,
+        "categories": {
+          "Fraud/Financial": 1,
+          "Theft": 1
+        }
+      },
+      "2019": {
+        "total": 3,
+        "categories": {
+          "Theft": 3
+        }
+      },
+      "2020": {
+        "total": 4,
+        "categories": {
+          "Theft": 2,
+          "Threats/Harassment": 2
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2023": {
+        "total": 2,
+        "categories": {
+          "Theft": 2
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Letts/Anderson Quad",
+    "lat": 38.9371,
+    "lon": -77.089,
+    "total": 41,
+    "categories": {
+      "Alcohol": 11,
+      "Drug": 1,
+      "Noise/Disturbance": 1,
+      "Property Crime": 9,
+      "Theft": 18,
+      "Threats/Harassment": 1
+    },
+    "by_year": {
+      "2017": {
+        "total": 24,
+        "categories": {
+          "Alcohol": 3,
+          "Noise/Disturbance": 1,
+          "Property Crime": 7,
+          "Theft": 13
+        }
+      },
+      "2018": {
+        "total": 4,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 1,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2019": {
+        "total": 6,
+        "categories": {
+          "Alcohol": 5,
+          "Threats/Harassment": 1
+        }
+      },
+      "2020": {
+        "total": 6,
+        "categories": {
+          "Alcohol": 2,
+          "Theft": 4
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 0,
+        "categories": {}
+      },
+      "2023": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Main Campus Grounds",
+    "lat": 38.9382,
+    "lon": -77.0875,
+    "total": 48,
+    "categories": {
+      "Alcohol": 4,
+      "Disorderly Conduct": 1,
+      "Drug": 3,
+      "Fraud/Financial": 4,
+      "Other": 2,
+      "Property Crime": 8,
+      "Public Safety": 2,
+      "Sexual Offense": 4,
+      "Theft": 12,
+      "Threats/Harassment": 7,
+      "Traffic": 1
+    },
+    "by_year": {
+      "2017": {
+        "total": 9,
+        "categories": {
+          "Drug": 1,
+          "Other": 1,
+          "Property Crime": 2,
+          "Sexual Offense": 2,
+          "Theft": 2,
+          "Threats/Harassment": 1
+        }
+      },
+      "2018": {
+        "total": 16,
+        "categories": {
+          "Alcohol": 1,
+          "Disorderly Conduct": 1,
+          "Fraud/Financial": 1,
+          "Property Crime": 1,
+          "Public Safety": 2,
+          "Sexual Offense": 1,
+          "Theft": 7,
+          "Threats/Harassment": 2
+        }
+      },
+      "2019": {
+        "total": 14,
+        "categories": {
+          "Alcohol": 3,
+          "Drug": 2,
+          "Fraud/Financial": 1,
+          "Other": 1,
+          "Property Crime": 3,
+          "Sexual Offense": 1,
+          "Theft": 2,
+          "Traffic": 1
+        }
+      },
+      "2020": {
+        "total": 0,
+        "categories": {}
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 5,
+        "categories": {
+          "Fraud/Financial": 2,
+          "Property Crime": 1,
+          "Theft": 1,
+          "Threats/Harassment": 1
+        }
+      },
+      "2023": {
+        "total": 1,
+        "categories": {
+          "Threats/Harassment": 1
+        }
+      },
+      "2025": {
+        "total": 1,
+        "categories": {
+          "Threats/Harassment": 1
+        }
+      },
+      "2026": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 1,
+          "Threats/Harassment": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Main Quad",
+    "lat": 38.9383,
+    "lon": -77.0868,
+    "total": 30,
+    "categories": {
+      "Alcohol": 1,
+      "Disorderly Conduct": 3,
+      "Other": 1,
+      "Property Crime": 5,
+      "Robbery": 1,
+      "Theft": 17,
+      "Threats/Harassment": 2
+    },
+    "by_year": {
+      "2017": {
+        "total": 10,
+        "categories": {
+          "Alcohol": 1,
+          "Disorderly Conduct": 2,
+          "Other": 1,
+          "Property Crime": 2,
+          "Theft": 4
+        }
+      },
+      "2018": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      },
+      "2019": {
+        "total": 2,
+        "categories": {
+          "Theft": 2
+        }
+      },
+      "2020": {
+        "total": 12,
+        "categories": {
+          "Property Crime": 2,
+          "Theft": 10
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 0,
+        "categories": {}
+      },
+      "2023": {
+        "total": 5,
+        "categories": {
+          "Disorderly Conduct": 1,
+          "Robbery": 1,
+          "Theft": 1,
+          "Threats/Harassment": 2
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Campus Gates",
+    "lat": 38.9388,
+    "lon": -77.0858,
+    "total": 30,
+    "categories": {
+      "Alcohol": 5,
+      "Drug": 15,
+      "Property Crime": 2,
+      "Theft": 5,
+      "Threats/Harassment": 1,
+      "Traffic": 2
+    },
+    "by_year": {
+      "2017": {
+        "total": 4,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 1,
+          "Threats/Harassment": 1,
+          "Traffic": 1
+        }
+      },
+      "2018": {
+        "total": 5,
+        "categories": {
+          "Drug": 4,
+          "Traffic": 1
+        }
+      },
+      "2019": {
+        "total": 3,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 1,
+          "Theft": 1
+        }
+      },
+      "2020": {
+        "total": 6,
+        "categories": {
+          "Drug": 2,
+          "Theft": 4
+        }
+      },
+      "2021": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      },
+      "2022": {
+        "total": 8,
+        "categories": {
+          "Alcohol": 2,
+          "Drug": 6
+        }
+      },
+      "2023": {
+        "total": 3,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 1,
+          "Property Crime": 1
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "East Campus",
+    "lat": 38.936,
+    "lon": -77.0843,
+    "total": 27,
+    "categories": {
+      "Alcohol": 1,
+      "Assault": 3,
+      "Drug": 1,
+      "Property Crime": 6,
+      "Theft": 15,
+      "Traffic": 1
+    },
+    "by_year": {
+      "2017": {
+        "total": 3,
+        "categories": {
+          "Assault": 1,
+          "Property Crime": 1,
+          "Theft": 1
+        }
+      },
+      "2018": {
+        "total": 2,
+        "categories": {
+          "Property Crime": 1,
+          "Traffic": 1
+        }
+      },
+      "2019": {
+        "total": 3,
+        "categories": {
+          "Assault": 1,
+          "Drug": 1,
+          "Property Crime": 1
+        }
+      },
+      "2020": {
+        "total": 14,
+        "categories": {
+          "Property Crime": 2,
+          "Theft": 12
+        }
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 1,
+        "categories": {
+          "Property Crime": 1
+        }
+      },
+      "2023": {
+        "total": 4,
+        "categories": {
+          "Alcohol": 1,
+          "Assault": 1,
+          "Theft": 2
+        }
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  },
+  {
+    "name": "Athletic Fields",
+    "lat": 38.935,
+    "lon": -77.087,
+    "total": 11,
+    "categories": {
+      "Alcohol": 1,
+      "Assault": 2,
+      "Drug": 4,
+      "Fraud/Financial": 1,
+      "Theft": 3
+    },
+    "by_year": {
+      "2017": {
+        "total": 3,
+        "categories": {
+          "Alcohol": 1,
+          "Drug": 2
+        }
+      },
+      "2018": {
+        "total": 3,
+        "categories": {
+          "Drug": 2,
+          "Theft": 1
+        }
+      },
+      "2019": {
+        "total": 3,
+        "categories": {
+          "Fraud/Financial": 1,
+          "Theft": 2
+        }
+      },
+      "2020": {
+        "total": 0,
+        "categories": {}
+      },
+      "2021": {
+        "total": 0,
+        "categories": {}
+      },
+      "2022": {
+        "total": 2,
+        "categories": {
+          "Assault": 2
+        }
+      },
+      "2023": {
+        "total": 0,
+        "categories": {}
+      },
+      "2025": {
+        "total": 0,
+        "categories": {}
+      },
+      "2026": {
+        "total": 0,
+        "categories": {}
+      }
+    }
+  }
+]
